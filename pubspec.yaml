@@ -41,6 +41,8 @@ dependencies:
   cloud_firestore: ^7.2.0
   url_launcher: ^6.3.3
   http: ^1.6.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
 
 dev_dependencies:
   integration_test:
@@ -70,6 +72,13 @@ flutter:
     - assets/images/titipin_logo.png
     - assets/images/catalog/box_placeholder.png
     - assets/images/catalog/box_mascot.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/titipin_logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/titipin_logo.png"
 
   # To add assets to your application, add an assets section, like this:
   # assets:
