@@ -61,3 +61,7 @@ key.properties
 /functions/.secret.local
 .firebase/
 /functions/
+
+android/app/google-services.json
+*-base64.txt
+/android/build/
